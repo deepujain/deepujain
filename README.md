@@ -21,7 +21,6 @@ Say hi on [X](https://x.com/deepujain).
 
 #### Patents and research
 
-- **[Light My Cells 2](https://github.com/deepujain/light-my-cells-2)** - I train computer vision models to predict fluorescence in the nucleus, mitochondria, actin and tubulin from a single transmitted-light microscope image. [Best Focus V7 result](https://lightmycells2.grand-challenge.org/evaluation/d2f3152d-de06-43f1-8d69-3f32a543e9cf/)
 - **[Patents](https://patents.google.com/?inventor=Deepak+Kumar+Vasthimal)** - 18 granted US patents from eBay and Yahoo across streaming data processing, adaptive data platforms, secure device handoff, payments and search.
 - **[Research](https://scholar.google.com/citations?user=c--j8zcAAAAJ)** - Papers and talks at IEEE/ACM BDCAT, IEEE BigDataSecurity, IEEE/ACM UCC, IEEE SC2, IEEE CloudCom, Springer CLOUD, the ORSUM workshop at ACM RecSys, GrafanaCon and the Yahoo Technical Conference on deep learning for e-commerce search, ad targeting, A/B test reporting and big data platforms at scale.
 
@@ -56,3 +55,7 @@ Agent-assisted mathematical research and visual explanations, with reproducible 
 
 - 🔺 **[Ramsey’s six-person party problem](https://deepujain.github.io/ramsey-six-person-party-problem/)** - How many people guarantee three who all know each other, or three who are all strangers? Six. See why five can avoid both and six cannot. [Code and proof](https://github.com/deepujain/ramsey-six-person-party-problem).
 - ♟️ **[The missing-corners domino problem](https://deepujain.github.io/missing-corners-domino-problem/)** - Can dominoes cover a chessboard with two opposite corners removed? No. Every domino covers one dark and one light square, but the board has two extra light squares. [Code and proof](https://github.com/deepujain/missing-corners-domino-problem).
+
+#### Biology
+
+- 🔬 **[Light My Cells 2](https://github.com/deepujain/light-my-cells-2)** - Can we study living cells with fewer dyes and less exposure to bright light? [My V7 model](https://lightmycells2.grand-challenge.org/evaluation/d2f3152d-de06-43f1-8d69-3f32a543e9cf/) predicts fluorescence for four cell structures from one transmitted-light image and ranked **28th out of 77 submissions** on the [Best Focus mock leaderboard](https://lightmycells2.grand-challenge.org/evaluation/mock-phase/leaderboard/) on December 17, 2026.
